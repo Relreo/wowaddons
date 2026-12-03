@@ -21,13 +21,13 @@ path so search/install/update pull the matching CurseForge files.
 ### From GitHub (easiest for sharing)
 
 ```
-pip install git+https://github.com/YOURNAME/wowaddons.git
+pip install git+https://github.com/Relreo/wowaddons.git
 ```
 
 ### From a local clone
 
 ```
-git clone https://github.com/YOURNAME/wowaddons.git
+git clone https://github.com/Relreo/wowaddons.git
 pip install wowaddons/
 ```
 
